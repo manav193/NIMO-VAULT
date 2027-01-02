@@ -1,7 +1,7 @@
 {
   "name": "nimo-vault",
   "version": "0.1.0",
-  "description": "Minimal encrypted key-value vault library and CLI built with TypeScript and Node.js",
+  "description": "Minimal in-memory encrypted key-value vault library built with TypeScript and Node.js",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
   "scripts": {
